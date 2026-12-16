@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+    char s[100],*left,*right;
+    int flag=1;
+    fgets(s,sizeof(s),stdin);
+    s[strcspn(s,"\n")]='\0';
+    left=s;
+    right=s;
+    while(*right!='\0')
+        right++;
+    if(right>s) right--;
+    while(left<right)
+    {
+        if(*left!=*right)
+        {
+            flag=0;
+            break;
+        }
+        left++;
+        right--;
+    }
+    if(flag) printf("Palindrome");
+    else printf("Not Palindrome");
+    return 0;
+}
