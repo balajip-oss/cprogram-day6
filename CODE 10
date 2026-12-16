@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main()
+{
+    char s[100];
+    int count=0;
+    char *p;
+    fgets(s,sizeof(s),stdin);
+    for(p=s;*p!='\0' && *p!='\n';p++)
+        count++;
+    printf("Length = %d",count);
+    return 0;
+}
