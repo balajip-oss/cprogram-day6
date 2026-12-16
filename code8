@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main()
+{
+    int a[6]={10,20,30,40,50,60};
+    int *p=&a[1];
+    int *q=&a[5];
+    printf("Difference = %td",q-p);
+    return 0;
+}
