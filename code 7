@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main()
+{
+    int a[5]={5,10,15,20,25};
+    int i;
+    for(i=0;i<5;i++)
+    {
+        printf("Array = %d\n",a[i]);
+        printf("Pointer = %d\n",*(a+i));
+    }
+    return 0;
+}
