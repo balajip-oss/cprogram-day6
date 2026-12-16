@@ -1,0 +1,24 @@
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+    char s[100],temp;
+    char *left,*right;
+    fgets(s,sizeof(s),stdin);
+    s[strcspn(s,"\n")]='\0';
+    left=s;
+    right=s;
+    while(*right!='\0')
+        right++;
+    if(right>s) right--;
+    while(left<right)
+    {
+        temp=*left;
+        *left=*right;
+        *right=temp;
+        left++;
+        right--;
+    }
+    printf("%s",s);
+    return 0;
+}
