@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+{
+    int a[4]={10,20,30,40};
+    int *p=a;
+    printf("%d\n",*p);
+    printf("%d\n",*(p+1));
+    p++;
+    printf("Increment = %d\n",*p);
+    p--;
+    printf("Decrement = %d\n",*p);
+    printf("Addition = %d\n",*(p+2));
+    return 0;
+}
