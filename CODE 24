@@ -1,0 +1,17 @@
+#include <stdio.h>
+struct Date {
+    int day,month,year;
+};
+int main()
+{
+    struct Date a,b;
+    scanf("%d%d%d",&a.day,&a.month,&a.year);
+    scanf("%d%d%d",&b.day,&b.month,&b.year);
+    if(a.day==b.day &&
+       a.month==b.month &&
+       a.year==b.year)
+        printf("Dates are equal");
+    else
+        printf("Dates are not equal");
+    return 0;
+}
